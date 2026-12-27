@@ -1,0 +1,179 @@
+# Holidays already past, as declared. date|name|states. States: * all, -A,B all but those. Source: officeholidays.com, read 2026-12-27.
+2024-01-01|Tahun Baharu|-JHR,KDH,KTN,PLS,TRG
+2024-01-14|Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan|NSN
+2024-01-25|Hari Thaipusam|JHR,KUL,NSN,PNG,PRK,PJY,SGR
+2024-02-01|Hari Wilayah Persekutuan|KUL,LBN,PJY
+2024-02-08|Israk dan Mikraj|KDH,NSN,PLS,TRG
+2024-02-10|Tahun Baharu Cina|*
+2024-02-11|Tahun Baharu Cina (Hari Kedua)|*
+2024-02-12|Cuti Ganti Tahun Baharu Cina|-JHR,KDH
+2024-02-20|Hari Pengisytiharan Tarikh Kemerdekaan|MLK
+2024-03-04|Hari Ulang Tahun Pertabalan Sultan Terengganu|TRG
+2024-03-12|Awal Ramadan|JHR,KDH,MLK
+2024-03-23|Hari Keputeraan Sultan Johor|JHR
+2024-03-28|Hari Nuzul Al-Quran|-JHR,KDH,MLK,NSN,SBH,SWK
+2024-03-29|Good Friday|SBH,SWK
+2024-04-10|Hari Raya Puasa|*
+2024-04-11|Hari Raya Puasa (Hari Kedua)|*
+2024-04-26|Hari Keputeraan Sultan Terengganu|TRG
+2024-05-01|Hari Pekerja|*
+2024-05-17|Hari Ulang Tahun Keputeraan Raja Perlis|PLS
+2024-05-22|Hari Wesak|*
+2024-05-22|Hari Hol Almarhum Sultan Ahmad Shah|PHG
+2024-05-30|Pesta Kaamatan|SBH,LBN
+2024-05-31|Pesta Kaamatan (Hari Kedua)|SBH,LBN
+2024-06-01|Hari Gawai Dayak|SWK
+2024-06-02|Hari Gawai Dayak (Hari Kedua)|SWK
+2024-06-03|Hari Keputeraan Rasmi Yang di-Pertuan Agong|*
+2024-06-16|Hari Arafah|KTN
+2024-06-17|Hari Raya Qurban|*
+2024-06-18|Hari Raya Qurban (Hari Kedua)|KDH,KTN,PLS,TRG
+2024-06-30|Hari Keputeraan Sultan Kedah|KDH
+2024-07-07|Hari Tapak Warisan Dunia George Town|PNG
+2024-07-07|Awal Muharam (Maal Hijrah)|*
+2024-07-08|Cuti Ganti Awal Muharam|-JHR,KDH,KTN,TRG
+2024-07-13|Hari Jadi Yang di-Pertua Negeri Pulau Pinang|PNG
+2024-07-22|Hari Kemerdekaan Sarawak|SWK
+2024-07-30|Hari Keputeraan Sultan Pahang|PHG
+2024-08-11|Hari Hol Almarhum Sultan Iskandar|JHR
+2024-08-24|Hari Jadi Yang di-Pertua Negeri Melaka|MLK
+2024-08-31|Hari Kebangsaan|*
+2024-09-16|Hari Malaysia|*
+2024-09-16|Maulidur Rasul|*
+2024-09-29|Hari Keputeraan Sultan Kelantan|KTN
+2024-09-30|Hari Keputeraan Sultan Kelantan (Hari Kedua)|KTN
+2024-10-05|Hari Jadi Yang di-Pertua Negeri Sabah|SBH
+2024-10-12|Hari Jadi Yang di-Pertua Negeri Sarawak|SWK
+2024-10-31|Hari Deepavali|-SWK
+2024-11-01|Hari Keputeraan Sultan Perak|PRK
+2024-12-11|Hari Keputeraan Sultan Selangor|SGR
+2024-12-24|Christmas Eve|SBH
+2024-12-25|Hari Krismas|*
+2025-01-01|Tahun Baharu|-JHR,KDH,KTN,PLS,TRG
+2025-01-14|Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan|NSN
+2025-01-27|Israk dan Mikraj|KDH,NSN,PLS,TRG
+2025-01-29|Tahun Baharu Cina|*
+2025-01-30|Tahun Baharu Cina (Hari Kedua)|*
+2025-02-01|Hari Wilayah Persekutuan|KUL,LBN,PJY
+2025-02-11|Hari Thaipusam|JHR,KDH,KUL,NSN,PNG,PRK,PJY,SGR
+2025-02-20|Hari Pengisytiharan Tarikh Kemerdekaan|MLK
+2025-03-02|Awal Ramadan|JHR,KDH
+2025-03-04|Hari Ulang Tahun Pertabalan Sultan Terengganu|TRG
+2025-03-18|Hari Nuzul Al-Quran|-JHR,KDH,MLK,NSN,SBH,SWK
+2025-03-23|Hari Keputeraan Sultan Johor|JHR
+2025-03-30|Hari Jadi Yang di-Pertua Negeri Sabah|SBH
+2025-03-31|Hari Raya Puasa|*
+2025-04-01|Hari Raya Puasa (Hari Kedua)|*
+2025-04-02|Hari Raya Puasa (Hari Ketiga)|MLK
+2025-04-02|Cuti Ganti Hari Jadi Yang di-Pertua Negeri Sabah|SBH
+2025-04-17|Cuti Peristiwa|PLS
+2025-04-18|Good Friday|SBH,SWK
+2025-04-26|Hari Keputeraan Sultan Terengganu|TRG
+2025-05-01|Hari Pekerja|*
+2025-05-12|Hari Wesak|*
+2025-05-17|Hari Ulang Tahun Keputeraan Raja Perlis|PLS
+2025-05-22|Hari Hol Almarhum Sultan Ahmad Shah|PHG
+2025-05-30|Pesta Kaamatan|SBH,LBN
+2025-05-31|Pesta Kaamatan (Hari Kedua)|SBH,LBN
+2025-06-01|Hari Gawai Dayak|SWK
+2025-06-02|Hari Gawai Dayak (Hari Kedua)|SWK
+2025-06-02|Hari Keputeraan Rasmi Yang di-Pertuan Agong|*
+2025-06-03|Cuti Ganti Hari Gawai Dayak|SWK
+2025-06-06|Hari Arafah|KTN,TRG
+2025-06-07|Hari Raya Qurban|*
+2025-06-08|Hari Raya Qurban (Hari Kedua)|KDH,KTN,PLS,TRG
+2025-06-22|Hari Keputeraan Sultan Kedah|KDH
+2025-06-27|Awal Muharam (Maal Hijrah)|*
+2025-07-07|Hari Tapak Warisan Dunia George Town|PNG
+2025-07-12|Hari Jadi Yang di-Pertua Negeri Pulau Pinang|PNG
+2025-07-22|Hari Kemerdekaan Sarawak|SWK
+2025-07-30|Hari Keputeraan Sultan Pahang|PHG
+2025-07-31|Hari Hol Almarhum Sultan Iskandar|JHR
+2025-08-24|Hari Jadi Yang di-Pertua Negeri Melaka|MLK
+2025-08-31|Hari Kebangsaan|*
+2025-09-01|Cuti Ganti Hari Kebangsaan|-KDH,KTN,TRG
+2025-09-05|Maulidur Rasul|*
+2025-09-15|Cuti Peristiwa|*
+2025-09-16|Hari Malaysia|*
+2025-09-29|Hari Keputeraan Sultan Kelantan|KTN
+2025-09-30|Hari Keputeraan Sultan Kelantan (Hari Kedua)|KTN
+2025-10-11|Hari Jadi Yang di-Pertua Negeri Sarawak|SWK
+2025-10-20|Hari Deepavali|-SWK
+2025-11-07|Hari Keputeraan Sultan Perak|PRK
+2025-12-11|Hari Keputeraan Sultan Selangor|SGR
+2025-12-24|Christmas Eve|SBH
+2025-12-25|Hari Krismas|*
+2026-01-01|Tahun Baharu|-JHR,KDH,KTN,PLS,TRG
+2026-01-14|Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan|NSN
+2026-01-17|Israk dan Mikraj|KDH,NSN,PLS,TRG
+2026-01-18|Cuti Ganti Israk dan Mikraj|TRG
+2026-02-01|Hari Thaipusam|JHR,KDH,KUL,NSN,PNG,PRK,PJY,SGR
+2026-02-01|Hari Wilayah Persekutuan|KUL,LBN,PJY
+2026-02-02|Cuti Ganti Hari Thaipusam|NSN,PNG,PRK,SGR
+2026-02-02|Cuti Ganti Hari Wilayah Persekutuan|KUL,LBN,PJY
+2026-02-03|Cuti Ganti Hari Thaipusam|KUL,PJY
+2026-02-17|Tahun Baharu Cina|*
+2026-02-18|Tahun Baharu Cina (Hari Kedua)|*
+2026-02-19|Awal Ramadan|JHR,KDH
+2026-02-20|Hari Pengisytiharan Tarikh Kemerdekaan|MLK
+2026-03-04|Hari Ulang Tahun Pertabalan Sultan Terengganu|TRG
+2026-03-07|Hari Nuzul Al-Quran|-JHR,KDH,MLK,NSN,SBH,SWK
+2026-03-08|Cuti Ganti Hari Nuzul Al-Quran|KTN,TRG
+2026-03-20|Cuti Peristiwa|*
+2026-03-21|Hari Raya Puasa|*
+2026-03-22|Hari Raya Puasa (Hari Kedua)|*
+2026-03-23|Cuti Ganti Hari Raya Puasa|-JHR
+2026-03-23|Hari Keputeraan Sultan Johor|JHR
+2026-03-24|Cuti Ganti Hari Raya Puasa|JHR
+2026-04-03|Good Friday|SBH,SWK
+2026-04-26|Hari Keputeraan Sultan Terengganu|TRG
+2026-05-01|Hari Pekerja|*
+2026-05-17|Hari Ulang Tahun Keputeraan Raja Perlis|PLS
+2026-05-18|Cuti Ganti Hari Ulang Tahun Keputeraan Raja Perlis|PLS
+2026-05-22|Hari Hol Almarhum Sultan Ahmad Shah|PHG
+2026-05-26|Hari Arafah|KTN,TRG
+2026-05-27|Hari Raya Qurban|*
+2026-05-28|Hari Raya Qurban (Hari Kedua)|KDH,KTN,PLS,TRG
+2026-05-30|Pesta Kaamatan|SBH,LBN
+2026-05-31|Pesta Kaamatan (Hari Kedua)|SBH,LBN
+2026-05-31|Hari Wesak|*
+2026-06-01|Hari Gawai Dayak|SWK
+2026-06-01|Hari Keputeraan Rasmi Yang di-Pertuan Agong|*
+2026-06-02|Hari Gawai Dayak (Hari Kedua)|SWK
+2026-06-03|Cuti Ganti Hari Wesak|SWK
+2026-06-04|Cuti Ganti Hari Gawai Dayak|SWK
+2026-06-17|Awal Muharam (Maal Hijrah)|*
+2026-07-05|Hari Keputeraan Sultan Kedah|KDH
+2026-07-07|Hari Tapak Warisan Dunia George Town|PNG
+2026-07-11|Hari Jadi Yang di-Pertua Negeri Pulau Pinang|PNG
+2026-07-13|Cuti Peristiwa|JHR
+2026-07-21|Hari Hol Almarhum Sultan Iskandar|JHR
+2026-07-22|Hari Kemerdekaan Sarawak|SWK
+2026-07-31|Hari Keputeraan Sultan Pahang|PHG
+2026-08-03|Cuti Peristiwa|NSN
+2026-08-24|Hari Jadi Yang di-Pertua Negeri Melaka|MLK
+2026-08-25|Maulidur Rasul|*
+2026-08-31|Hari Kebangsaan|*
+2026-09-01|Cuti Peristiwa|SGR
+2026-09-16|Hari Malaysia|*
+2026-09-29|Hari Keputeraan Sultan Kelantan|KTN
+2026-09-30|Hari Keputeraan Sultan Kelantan (Hari Kedua)|KTN
+2026-10-10|Hari Jadi Yang di-Pertua Negeri Sarawak|SWK
+2026-10-26|Cuti Peristiwa|SGR
+2026-11-06|Hari Keputeraan Sultan Perak|PRK
+2026-11-08|Hari Deepavali|-SWK
+2026-11-09|Cuti Ganti Hari Deepavali|-KDH,KTN,SWK,TRG
+2026-11-16|Cuti Peristiwa|MLK
+# Special days given by one state or for one occasion.
+2024-04-09|Cuti Peristiwa|KTN
+2024-04-15|Cuti Peristiwa|MLK
+2024-06-03|Cuti Ganti Hari Gawai Dayak|SWK
+2024-08-25|Cuti Peristiwa|JHR
+2025-03-30|Cuti Peristiwa|KDH,KTN,TRG
+2025-04-28|Cuti Peristiwa|JHR
+2025-11-29|Cuti Peristiwa|SBH
+2025-12-15|Cuti Peristiwa|JHR
+2026-03-19|Cuti Peristiwa|KTN,TRG
+2026-03-24|Cuti Peristiwa|MLK
+2026-04-15|Cuti Peristiwa|MLK
+2026-05-25|Cuti Peristiwa|JHR

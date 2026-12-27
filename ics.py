@@ -16,6 +16,8 @@ for code, name in STATES.items():
     out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Kalendar Kuda//Cuti//MS", "CALSCALE:GREGORIAN", f"X-WR-CALNAME:Cuti {name}", "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     seen = set()
     for h in data["holidays"]:
+        if not "2026-12" <= h["date"] < data["anggaranDari"]:      # subscribers get official years only
+            continue
         if "*" not in h["states"] and code not in h["states"]:
             continue
         day = date.fromisoformat(h["date"])
