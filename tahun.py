@@ -82,14 +82,15 @@ def cuti(y, contoh, h):
         for d in gerak.get(nama) or [date(y, int(c["date"][5:7]), int(c["date"][8:]))]:
             out.append({**{k: v for k, v in c.items() if k != "tentative"}, "date": str(d), "name": nama, **({} if nama in tetap else {"tentative": True})})
     out.sort(key=lambda x: x["date"])
-    # A holiday on the weekly rest day moves to the next free day. Kedah gives none; Kelantan and Terengganu give one for Saturdays.
+    # A holiday on the weekly rest day moves to the next free day. Kelantan and Terengganu give one for
+    # Saturdays, Kedah only for Fridays (its 2026 notice), which goes past the Saturday to Sunday.
     ganti = {}
     for s in STATES:
-        ada = {x["date"] for x in out if s in x["states"] or x["states"] == ["*"]}; rehat = 5 if s in ("KTN", "TRG") else 6
+        ada = {x["date"] for x in out if s in x["states"] or x["states"] == ["*"]}; rehat = {"KTN": 5, "TRG": 5, "KDH": 4}.get(s, 6)
         for x in list(out):
             d = date.fromisoformat(x["date"])
-            if s == "KDH" or not (s in x["states"] or x["states"] == ["*"]) or d.weekday() != rehat: continue
-            while str(d) in ada: d += sehari
+            if not (s in x["states"] or x["states"] == ["*"]) or d.weekday() != rehat: continue
+            while str(d) in ada or (s == "KDH" and d.weekday() == 5): d += sehari
             if d.year == y: ada.add(str(d)); ganti.setdefault((str(d), re.sub(r" \(.*", "", x["name"]), bool(x.get("mandatory"))), []).append(s)
     return out + [{"date": d, "name": "Cuti Ganti " + n, "states": s, "short": "Cuti Ganti", "tentative": True, "replacement": True, **({"mandatory": True} if m else {})} for (d, n, m), s in ganti.items()]
 
